@@ -17,6 +17,7 @@
 
 4. **[CNKI翻译助手](https://www.cnki.net)**
    - 专业翻译网站，包含行业专业词汇和例句，适合技术文档翻译。
+5. **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
